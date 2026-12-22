@@ -4,8 +4,8 @@ Guidance for Claude Code when working in this repository.
 
 ## What this is
 
-Terraform for the tenant EVPN fabric on the mobile tenant hypervisor (hv02,
-node `dv02hyp002p02`): the OpenFabric underlay, this node's VTEP identity, and
+Terraform for the tenant EVPN fabric on the mobile tenant hypervisor (node
+`dv02hyp004p01` since CHG-0129; `dv02hyp002p02` before): the OpenFabric underlay, this node's VTEP identity, and
 the EVPN controller.
 
 `deevnet-docs` is authoritative. ADR-0001 defines the fabric model, ADR-0002 the
