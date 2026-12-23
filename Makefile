@@ -14,11 +14,13 @@ IMAGE_FACTORY ?= $(CURDIR)/../deevnet-image-factory
 # The hypervisor, by inventory name, which since ADR-0008 is also its Proxmox
 # node name. It used to be the slot name "pve2", read from a rendered file that
 # was never refreshed - the stale node name pve-node-rename.md warns about.
-PVE_HOST      ?= dv02hyp002p02
+PVE_HOST      ?= dv02hyp004p01
 PVE_CREDS     := $(IMAGE_FACTORY)/scripts/pve-creds
 CREDS         := eval "$$($(PVE_CREDS) $(PVE_HOST) $(PVE_HOST))"
 
-FABRIC  ?= fabric/mobile-dv02hyp002p02
+# The tenant hypervisor's fabric (CHG-0129). dv02hyp002p02's stays until that
+# node leaves the site: PVE_HOST=dv02hyp002p02 FABRIC=fabric/mobile-dv02hyp002p02.
+FABRIC  ?= fabric/mobile-dv02hyp004p01
 
 # Extra args for apply/destroy. Terraform prompts for approval by default and
 # that is the right default for a human at a terminal; pass AUTO=1 for a

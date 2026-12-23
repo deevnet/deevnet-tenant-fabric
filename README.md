@@ -35,7 +35,8 @@ cutover were applied from.
 ## Layout
 
 ```
-fabric/mobile-dv02hyp002p02/   the fabric - substrate-owned, built once
+fabric/mobile-dv02hyp004p01/   the fabric on the tenant hypervisor - substrate-owned, built once
+fabric/mobile-dv02hyp002p02/   the same, on the node the tenants left (CHG-0129); goes when it leaves the site
 ```
 
 ## The structural point
